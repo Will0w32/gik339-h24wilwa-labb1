@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>h24wilwa</title>
+</head>
+<body>
+    <!-- 
+
+    Uppgift 1
+
+     Det är oftast bäst att placera script taggen precis innan body taggen tar slut då hela
+     html filen och alla element hinner ladda klart innan scriptet körs.
+     Annars kan man lägga in script taggen i <head> och använda sig av defer.
+     ( alltså <script src="script.js" defer>)
+     vilket gör så att scriptet laddas först men körs igång efter att html koden har laddat färdigt.
+
+     använder man sig inte av defer och placerar script taggen i head utan den eller mitt i body så
+     kan man orsaka problem som att sidan blir långsammare eller scriptet försöker använda element som 
+     inte finns än.
+     -->
+    <script src="script.js"></script>
+</body>
+</html>
